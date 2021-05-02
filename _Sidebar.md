@@ -13,4 +13,5 @@
 # 회의록  
 - [2021. 04. 10](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-2021.04.10)
 - [2021. 04. 17, 기존 코드 분석](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-2021.04.17---%EA%B8%B0%EC%A1%B4-%EC%BD%94%EB%93%9C-%EB%B6%84%EC%84%9D)
-- [2021. 04. 21](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-2021.04.21)      
+- [2021. 04. 21](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-2021.04.21)
+- [2021. 04.3 0](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki/%5B%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-2021.04.30)      
