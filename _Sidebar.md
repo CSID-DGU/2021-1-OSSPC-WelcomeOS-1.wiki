@@ -1,4 +1,4 @@
-# WelcomeOS Fest Wiki  
+# WelcomeOS Wiki  
 - [Home](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki) of the Wiki  
 # 협업 방법
 0. [개발 환경 세팅](https://github.com/CSID-DGU/2021-1-OSSPC-WelcomeOS-1/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85) 
